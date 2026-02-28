@@ -1,0 +1,10 @@
+ 
+console.log("1) forEach executes a function for each array element and cannot use break or continue. for...of is a loop for iterable objects and supports break and continue.");
+
+console.log("2) Hoisting moves declarations to the top of scope. var is initialized as undefined, while let and const remain in the Temporal Dead Zone until declared.");
+
+console.log("3) == compares values with type coercion. === compares both value and type without coercion.");
+
+console.log("4) try-catch handles errors. In async operations, it prevents crashes when await throws an error.");
+
+console.log("5) Type conversion is explicit like Number('5'). Coercion is automatic like '5' * 2.");
